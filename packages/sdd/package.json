@@ -1,0 +1,31 @@
+{
+  "name": "@frontagent/sdd",
+  "version": "2.1.1",
+  "description": "SDD (Specification Driven Development) 控制层 - Agent 行为约束引擎",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@frontagent/shared": "workspace:*",
+    "ajv": "^8.20.0",
+    "minimatch": "^10.2.5",
+    "yaml": "^2.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "typescript": "^6.0.3"
+  }
+}
